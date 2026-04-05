@@ -1,5 +1,7 @@
-# ---------- BUILD STAGE ----------
-FROM node:20-alpine AS build
+FROM node:20-alpine
+
+WORKDIR /app
+COPY realtime.js .
 
 EXPOSE 8080
 CMD ["node", "realtime.js"]
